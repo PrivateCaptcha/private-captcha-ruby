@@ -6,6 +6,7 @@ source 'https://rubygems.org'
 gemspec
 
 group :development, :test do
+  gem 'base64', '~> 0.1'
   gem 'minitest', '~> 6.0'
   gem 'rake', '~> 13.0'
   gem 'rubocop', '~> 1.0', require: false
